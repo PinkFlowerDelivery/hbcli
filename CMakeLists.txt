@@ -24,6 +24,11 @@ add_executable(main
     src/main.cpp 
     src/mouse.cpp
     src/devices/hm47.cpp
+    src/hid.cpp
+)
+
+target_include_directories(main PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/src
 )
 
 find_package(PkgConfig REQUIRED)
